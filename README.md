@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sysbin 👋
 
-<!--
-**SysbinStudio/SysbinStudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**独立开发者 / 全栈极客**  
+手搓 IDE、逆向 MC 协议、用纯 NumPy 写神经网络。
 
-Here are some ideas to get you started:
+## 正在做
+- [SinAI](https://github.com/SysbinStudio/SinAI) — 纯 NumPy 多任务神经网络 + 字符级 Transformer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 主要项目
+- [MinecraftJS](https://github.com/SysbinStudio/MinecraftJS)
+- [SysbinStudio_Code](https://github.com/SysbinStudio/SysbinStudio_Code)
+- [SysbinSystemTools](https://github.com/SysbinStudio/SysbinSystemTools)
+- [RCT](https://github.com/SysbinStudio/RCT)
+
+## 找到我
+- 网站：https://www.123pen.cn
+- GitHub：[@SysbinStudio](https://github.com/SysbinStudio)
