@@ -14,6 +14,6 @@
 
 ## 找到我
 - 网站：
--- [旧网站](https://www.123pen.cn)
--- [新网站](https://sysbin.top)
+> [旧网站](https://www.123pen.cn)
+> [新网站](https://sysbin.top)
 - GitHub：[@SysbinStudio](https://github.com/SysbinStudio)
