@@ -11,7 +11,6 @@
 - [SinAI](https://github.com/SysbinStudio/SinAI)
 
 ## 找到我
-## 找到我
 - 网站：
   - [旧网站](https://www.123pen.cn)
   - [新网站](https://sysbin.top)
